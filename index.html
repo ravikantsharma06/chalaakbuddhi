@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chalaak Buddhi: 3 Levels of SNATCH</title><link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Bangers&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="lights"></div>
+<header><b class="logo">CHALAAK BUDDHI</b><span id="status">Studio ready</span><button id="sound">Sound: On</button></header>
+
+<section id="intro">
+ <h1>CHALAAK<br>BUDDHI</h1><p class="ribbon">3 LEVELS OF SNATCH</p>
+ <p>“Sirf sahi jawab dena hi nahi, saamne wale ki chaal samajhna bhi zaroori hai!” <small>Host: Rishikant</small></p>
+ <div class="levels"><p><b>Level 1: Easy</b>3 questions, 3 options</p><p><b>Level 2: Medium</b>3 questions, 4 options</p><p><b>Level 3: Final</b>1 question, 5 options</p></div>
+ <p>Har question 100 points. Har level mein ek SNATCH.</p>
+ <div class="names"><label>Player 1<input id="n0" value="Siddhart" maxlength="14"></label><label>Player 2<input id="n1" value="Karuna" maxlength="14"></label></div>
+ <button id="start" class="big">Start Game</button>
+</section>
+
+<main id="stage" hidden>
+ <div id="board"><span id="meta"></span><h2 id="question"></h2><ol id="boardOptions"></ol></div>
+ <h3 id="banner" aria-live="polite"></h3>
+ <div class="arena">
+  <article class="player" id="p0"></article>
+  <aside class="score">
+   <div class="totals"><div><span id="s0">0</span><small id="m0"></small></div><em>VS</em><div><span id="s1">0</span><small id="m1"></small></div></div>
+   <p id="where"></p><p id="sn0"></p><p id="sn1"></p>
+   <div id="progress"></div>
+  </aside>
+  <article class="player" id="p1"></article>
+ </div>
+ <div id="result" hidden></div>
+ <nav class="host"><span>Host controls</span><button id="reveal" class="big">Reveal Both Answers</button><button id="next">Next Question</button><button id="reset">Reset Game</button></nav>
+</main>
+
+<section id="end" hidden><div class="trophy" id="trophy">🏆</div><h2 id="winner"></h2><p id="final"></p><button id="again" class="big">Play Again</button></section>
+
+<dialog id="booth"><h2 id="boothTitle"></h2><p id="boothText"></p><h3 id="boothQuestion"></h3><div id="choices"></div><button id="confirm" class="big"></button><button id="cancel">Back</button></dialog>
+<script src="script.js"></script></body></html>
